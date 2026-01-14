@@ -1,0 +1,13 @@
+{
+  "user1": {
+    "id": "u1",
+    "name": "user1",
+    "email": "user1@example.com",
+    "password": "password123"
+  },
+  "newUser": {
+    "name": "Juan Gómez",
+    "email": "juan.gomez@test.com",
+    "password": "NewUser123!"
+  }
+}
